@@ -1,0 +1,26 @@
+{
+  "name": "Aura Residences",
+  "short_name": "Aura",
+  "description": "Premium 3D Real Estate Website",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#d4af37",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/google/material-design-icons/master/png/maps/store_mall_directory/materialicons/48dp/2x/baseline_store_mall_directory_black_48dp.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/google/material-design-icons/master/png/maps/store_mall_directory/materialicons/48dp/2x/baseline_store_mall_directory_black_48dp.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/google/material-design-icons/master/png/maps/store_mall_directory/materialicons/48dp/2x/baseline_store_mall_directory_black_48dp.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
